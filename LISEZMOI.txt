@@ -1,0 +1,121 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║                    DRAPLUXE - Site E-Commerce                 ║
+║                    Draps 100% Coton - 5000 FCFA              ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📞 CONTACT : 00 221 77 701 05 95
+
+
+🚀 DÉMARRAGE RAPIDE
+═══════════════════════════════════════════════════════════════
+
+MÉTHODE LA PLUS SIMPLE (Recommandée) :
+────────────────────────────────────────────────────────────────
+
+1. Ouvrez le fichier : GUIDE-INSTALLATION-SIMPLE.md
+2. Suivez la "MÉTHODE 1 : EN LIGNE"
+3. Votre site sera en ligne en 10 minutes !
+
+✅ Aucune installation nécessaire sur votre ordinateur !
+
+
+MÉTHODE LOCALE (Sur votre ordinateur) :
+────────────────────────────────────────────────────────────────
+
+WINDOWS :
+  1. Double-cliquez sur : INSTALLATION-WINDOWS.bat
+  2. Suivez les instructions
+  3. Double-cliquez sur : START-DEV.bat
+  4. Visitez : http://localhost:3000/api/seed
+  5. Puis : http://localhost:3000
+
+MAC / LINUX :
+  1. Ouvrez le Terminal
+  2. Tapez : chmod +x INSTALLATION-MAC-LINUX.sh START-DEV.sh
+  3. Tapez : ./INSTALLATION-MAC-LINUX.sh
+  4. Suivez les instructions
+  5. Tapez : ./START-DEV.sh
+  6. Visitez : http://localhost:3000/api/seed
+  7. Puis : http://localhost:3000
+
+
+📋 FICHIERS IMPORTANTS
+═══════════════════════════════════════════════════════════════
+
+📖 GUIDE-INSTALLATION-SIMPLE.md
+   → Guide complet pas à pas
+
+🪟 INSTALLATION-WINDOWS.bat
+   → Script d'installation pour Windows
+
+🪟 START-DEV.bat
+   → Démarrer le site (Windows)
+
+🐧 INSTALLATION-MAC-LINUX.sh
+   → Script d'installation pour Mac/Linux
+
+🐧 START-DEV.sh
+   → Démarrer le site (Mac/Linux)
+
+
+🎨 PRODUITS DU SITE
+═══════════════════════════════════════════════════════════════
+
+✅ 10 draps 100% Coton Qualité Supérieure
+✅ 10 couleurs : Blanc, Beige, Rouge, Bleu, Rose, Orange, 
+                 Marron, Bleu Foncé, Noir, Gris
+✅ Prix : 5000 FCFA l'ensemble
+✅ Taille drap : 240x250cm
+✅ Taille oreiller : 50x70cm
+✅ Stock : 50 unités par couleur
+
+
+🖼️ REMPLACER LES IMAGES
+═══════════════════════════════════════════════════════════════
+
+Pour utiliser vos propres photos :
+
+1. Placez vos images dans le dossier : public/images/
+2. Nommez-les ainsi :
+   - drap-blanc.jpg
+   - drap-beige.jpg
+   - drap-rouge.jpg
+   - drap-bleu.jpg
+   - drap-rose.jpg
+   - drap-orange.jpg
+   - drap-marron.jpg
+   - drap-bleu-fonce.jpg
+   - drap-noir.jpg
+   - drap-gris.jpg
+
+3. Redémarrez le site
+
+
+🆘 BESOIN D'AIDE ?
+═══════════════════════════════════════════════════════════════
+
+Si vous avez des difficultés :
+
+1. Lisez le fichier : GUIDE-INSTALLATION-SIMPLE.md
+2. Vérifiez que Node.js est installé (node --version)
+3. Utilisez la méthode EN LIGNE (Vercel + Neon) - c'est plus simple !
+
+
+💡 CONSEIL
+═══════════════════════════════════════════════════════════════
+
+Pour la plupart des utilisateurs, la méthode EN LIGNE est :
+  ✅ Plus simple
+  ✅ Plus rapide
+  ✅ Gratuite
+  ✅ Accessible de partout
+  ✅ Pas besoin d'installation
+
+Voir : GUIDE-INSTALLATION-SIMPLE.md → MÉTHODE 1
+
+
+═══════════════════════════════════════════════════════════════
+                         BON COURAGE ! 🎉
+═══════════════════════════════════════════════════════════════
